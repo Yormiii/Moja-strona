@@ -314,8 +314,8 @@ Kwota 0 zł/mies. dotyczy dodatkowej infrastruktury najprostszej wersji w darmow
 
 | ID | Ustalenie lub problem | Status | Zalecane następne działanie |
 |---|---|---|---|
-| P-01 | Linki do `polityka-prywatnosci.html` nie odpowiadają istniejącej nazwie pliku | Otwarte | Po zgodzie poprawić ścieżkę albo nazwę pliku i sprawdzić oba odnośniki |
-| P-02 | Opisy trzech pozycji portfolio wymieniają funkcje nieobecne w demonstracjach | Otwarte | Ujednolicić opisy z demonstracjami albo osobno uzgodnić dodanie funkcji |
+| P-01 | Linki do `polityka-prywatnosci.html` nie odpowiadają istniejącej nazwie pliku | Poprawione na gałęzi `poprawki-webforge` (2026-12-26), czeka na publikację | Po zgodzie poprawić ścieżkę albo nazwę pliku i sprawdzić oba odnośniki |
+| P-02 | Opisy trzech pozycji portfolio wymieniają funkcje nieobecne w demonstracjach | Poprawione na gałęzi `poprawki-webforge` (2026-12-26), czeka na publikację | Ujednolicić opisy z demonstracjami albo osobno uzgodnić dodanie funkcji |
 | P-03 | Powielony HTML/CSS w ośmiu demonstracjach | Otwarte | Wydzielić wspólny szablon i dane branżowe |
 | P-04 | Brak potwierdzenia aktywacji FormSubmit i doręczenia poczty | Niezweryfikowane | Kontrolowany test formularza zapytania i opinii oraz sprawdzenie skrzynki |
 | P-05 | Otwarcie strony podziękowania nie jest dowodem doręczenia e-maila | Ograniczenie obecnej konstrukcji | Weryfikować dostarczenie po stronie odbiorcy |
@@ -403,3 +403,18 @@ Kwota 0 zł/mies. dotyczy dodatkowej infrastruktury najprostszej wersji w darmow
 
 **Zakres zmian:** wyłącznie `AUDYT_WEBFORGE.md`; bez zmian HTML, CSS, formularzy, konfiguracji hostingu i domeny. Commit dokumentacji na `main` może uruchomić istniejący automatyczny proces GitHub Pages; nie jest to wdrożenie proponowanego generatora ani migracja.
 
+### 2026-12-26 — poprawki strony na gałęzi `poprawki-webforge`
+
+**Polecenie użytkownika:** wprowadzić poprawki strony przez GitHub. Publikacja na `main` dopiero po akceptacji.
+
+**Wykonane działania:**
+
+- Zmieniono nazwę `polityka-prywatnosci-gotowa.html` na `polityka-prywatnosci.html` (P-01) i uzupełniono podstawy prawne, odbiorców danych oraz prawa użytkownika.
+- Oznaczenie „Najczęściej wybierany” zmieniono na „Polecany”.
+- Dodano `webforge-mark.png` (znak widoczny na ciemnym tle) i poprawiono przyciętą ikonę `favicon.png`.
+- Rozdzielono sklejone pozycje menu „Oferta” i „Dlaczego my”.
+- W demach barbera, warsztatu i studia beauty dodano opisy usług, przykładowe cenniki, godziny i ilustracje; opisy w portfolio dostosowano do zawartości (P-02).
+
+**Wyniki:** pięć zmienionych stron otwarto lokalnie w szerokości 1280 i 390 px; bez brakujących plików i przewijania w bok.
+
+**Otwarte:** wpisać w polityce pełne dane administratora; sprawdzić doręczanie formularzy (P-04). Pozostałych pięciu demonstracji nie zmieniano.
