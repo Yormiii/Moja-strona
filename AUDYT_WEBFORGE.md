@@ -434,3 +434,7 @@ Kwota 0 zł/mies. dotyczy dodatkowej infrastruktury najprostszej wersji w darmow
 **Test:** 2026-12-26 o 20:26 zapytanie z formularza dotarło (P-04 rozwiązane dla formularza zapytania). Nazwy pól z polskimi znakami psuły się w e-mailu, więc zmieniono je na nazwy bez polskich znaków.
 
 **Otwarte:** test formularza opinii.
+
+### 2026-12-26 — usunięcie numeru telefonu i WhatsApp ze strony
+
+**Polecenie użytkownika:** numer ma być podawany dopiero po weryfikacji klienta. Usunięto telefon i WhatsApp ze strony głównej oraz polityki prywatności. Kontakt: formularz i kontakt@webforge.com.pl. Przy braku potwierdzenia wysyłki formularz proponuje teraz e-mail.
