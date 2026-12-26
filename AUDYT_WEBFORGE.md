@@ -420,3 +420,7 @@ Kwota 0 zł/mies. dotyczy dodatkowej infrastruktury najprostszej wersji w darmow
 **Publikacja:** po akceptacji użytkownika zmiany przeniesiono na `main` 2026-12-26. W polityce wpisano administratora danych podanego przez użytkownika.
 
 **Otwarte:** sprawdzić doręczanie formularzy (P-04). Pozostałych pięciu demonstracji nie zmieniano.
+
+### 2026-12-26 — zmiana ceny pakietu Start
+
+**Polecenie użytkownika:** obniżyć cenę 499 zł do 299 lub 399 zł. **Wykonano:** pakiet Start kosztuje teraz „od 399 zł”. Pakiet Firma bez zmian (od 899 zł).
