@@ -431,4 +431,6 @@ Kwota 0 zł/mies. dotyczy dodatkowej infrastruktury najprostszej wersji w darmow
 
 **Wykonane działania:** oba formularze wysyłają dane do Web3Forms (klucz jest z założenia publiczny). Dodano potwierdzenie, limit 20 sekund oraz przyciski WhatsApp i telefonu przy braku potwierdzenia. Zaktualizowano politykę prywatności. Wcześniejsze opisy FormSubmit w tym audycie są już nieaktualne.
 
-**Otwarte:** prawdziwy test formularza i doręczenia wiadomości (P-04).
+**Test:** 2026-12-26 o 20:26 zapytanie z formularza dotarło (P-04 rozwiązane dla formularza zapytania). Nazwy pól z polskimi znakami psuły się w e-mailu, więc zmieniono je na nazwy bez polskich znaków.
+
+**Otwarte:** test formularza opinii.
