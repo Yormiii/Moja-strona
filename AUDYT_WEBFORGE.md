@@ -424,3 +424,11 @@ Kwota 0 zł/mies. dotyczy dodatkowej infrastruktury najprostszej wersji w darmow
 ### 2026-12-26 — zmiana ceny pakietu Start
 
 **Polecenie użytkownika:** obniżyć cenę 499 zł do 299 lub 399 zł. **Wykonano:** pakiet Start kosztuje teraz „od 399 zł”. Pakiet Firma bez zmian (od 899 zł).
+
+### 2026-12-26 — zmiana usługi formularzy na Web3Forms
+
+**Powód:** FormSubmit w grudniu 2026 r. ma awarie, a testowe zapytanie użytkownika zawisło na wysyłaniu.
+
+**Wykonane działania:** oba formularze wysyłają dane do Web3Forms (klucz jest z założenia publiczny). Dodano potwierdzenie, limit 20 sekund oraz przyciski WhatsApp i telefonu przy braku potwierdzenia. Zaktualizowano politykę prywatności. Wcześniejsze opisy FormSubmit w tym audycie są już nieaktualne.
+
+**Otwarte:** prawdziwy test formularza i doręczenia wiadomości (P-04).
