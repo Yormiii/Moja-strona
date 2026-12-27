@@ -442,3 +442,5 @@ Kwota 0 zł/mies. dotyczy dodatkowej infrastruktury najprostszej wersji w darmow
 ### 2026-12-27 — podgląd strony z wynajmem dmuchańców
 
 **Polecenie użytkownika:** opublikować podgląd dla potencjalnego klienta. Dodano `podglad-dmuchance.html`: oznaczony jako podgląd, `noindex`, bez linku w menu i w mapie strony, bez danych kontaktowych klienta. Formularz niczego nie wysyła. Usunąć plik, jeśli klient zrezygnuje lub o to poprosi.
+
+**Zmiana tego samego dnia:** na prośbę użytkownika treść podglądu zaszyfrowano. Otwiera się tylko z pełnego linku z kluczem po znaku #; klucza nie zapisano w repozytorium.
