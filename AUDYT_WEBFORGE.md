@@ -444,3 +444,7 @@ Kwota 0 zł/mies. dotyczy dodatkowej infrastruktury najprostszej wersji w darmow
 **Polecenie użytkownika:** opublikować podgląd dla potencjalnego klienta. Dodano `podglad-dmuchance.html`: oznaczony jako podgląd, `noindex`, bez linku w menu i w mapie strony, bez danych kontaktowych klienta. Formularz niczego nie wysyła. Usunąć plik, jeśli klient zrezygnuje lub o to poprosi.
 
 **Zmiana tego samego dnia:** na prośbę użytkownika treść podglądu zaszyfrowano. Otwiera się tylko z pełnego linku z kluczem po znaku #; klucza nie zapisano w repozytorium.
+
+### 2026-12-27 — nowe usługi w cenniku
+
+**Polecenie użytkownika:** rozszerzyć ofertę o promocję w Google i karty NFC (karta za 99 zł). Dodano: Wizytówka Google 149 zł, Karta NFC na opinie 99 zł, Pakiet Widoczność od 549 zł (osobno od 647 zł). W formularzu pole „Rodzaj strony” zmieniono na „Temat” i dodano nowe opcje. Nie obiecujemy pozycji w Mapach ani nagród za opinie (zasady Google).
