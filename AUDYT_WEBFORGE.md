@@ -448,3 +448,5 @@ Kwota 0 zł/mies. dotyczy dodatkowej infrastruktury najprostszej wersji w darmow
 ### 2026-12-27 — nowe usługi w cenniku
 
 **Polecenie użytkownika:** rozszerzyć ofertę o promocję w Google i karty NFC (karta za 99 zł). Dodano: Wizytówka Google 149 zł, Karta NFC na opinie 99 zł, Pakiet Widoczność od 549 zł (osobno od 647 zł). W formularzu pole „Rodzaj strony” zmieniono na „Temat” i dodano nowe opcje. Nie obiecujemy pozycji w Mapach ani nagród za opinie (zasady Google).
+
+**Uzupełnienie tego samego dnia:** dodano usługi miesięczne: Opieka nad stroną 49 zł/mies. (do 2 drobnych zmian) i Media społecznościowe od 299 zł/mies. (8 postów, akceptacja klienta przed publikacją, budżet reklamowy osobno).
