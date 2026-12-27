@@ -438,3 +438,7 @@ Kwota 0 zł/mies. dotyczy dodatkowej infrastruktury najprostszej wersji w darmow
 ### 2026-12-26 — usunięcie numeru telefonu i WhatsApp ze strony
 
 **Polecenie użytkownika:** numer ma być podawany dopiero po weryfikacji klienta. Usunięto telefon i WhatsApp ze strony głównej oraz polityki prywatności. Kontakt: formularz i kontakt@webforge.com.pl. Przy braku potwierdzenia wysyłki formularz proponuje teraz e-mail.
+
+### 2026-12-27 — podgląd strony z wynajmem dmuchańców
+
+**Polecenie użytkownika:** opublikować podgląd dla potencjalnego klienta. Dodano `podglad-dmuchance.html`: oznaczony jako podgląd, `noindex`, bez linku w menu i w mapie strony, bez danych kontaktowych klienta. Formularz niczego nie wysyła. Usunąć plik, jeśli klient zrezygnuje lub o to poprosi.
